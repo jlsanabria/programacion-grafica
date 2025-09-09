@@ -13,12 +13,33 @@
         color: #fff;
         font-family: "Montserrat Alternates", sans-serif;
       }
+      button {
+        background-color: #f39c12;
+        border: none;
+        border-radius: 5px;
+        padding: 10px 20px;
+        cursor: pointer;
+        transition: background-color 0.3s;
+        margin-bottom: 10px;
+      }
+      a {
+        color: #000;        
+        font-weight: bold;
+        text-decoration: none;
+        transition: color 0.3s;
+      }
+      a:hover {
+        color: #5a4b33;
+      }
     </style>
 </head>
 
 <body>
   <h3>Práctica N° 1</h3>
   <h4>Jose Luis Sanabria Calle</h4>
+  <button>
+    <a href="https://github.com/jlsanabria/programacion-grafica">Enlace GitHub</a></button>
+  <br />
   <canvas id="webglcanvas" style="border: none" width="500" height="500"></canvas>
   <script id="vs" type="vertex">
         #version 300 es
